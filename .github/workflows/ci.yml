@@ -38,4 +38,4 @@ jobs:
         env:
           PYTHONPATH: ./实验3/code
         run: |
-          python -m pytest test/unit/ -v
+          python -m pytest "实验4/test/unit/" -v
